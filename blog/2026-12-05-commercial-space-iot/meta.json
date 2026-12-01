@@ -1,0 +1,35 @@
+{
+ "category": "스마트공간",
+ "tags": [
+  "스마트오피스",
+  "스마트빌딩",
+  "빌딩IoT",
+  "스마트싱스프로",
+  "무인매장자동화",
+  "사무실자동화",
+  "상업공간IoT",
+  "스타트홈"
+ ],
+ "youtube_url": "https://youtu.be/Bt372uawuVk",
+ "schedule": "2026-12-05 09:00",
+ "title": "사무실부터 14층 빌딩까지, 상업 공간에 IoT를 넣으면 달라지는 것들",
+ "images": [],
+ "sources": [
+  "유튜브 영상 설명·자막 https://youtu.be/Bt372uawuVk (14개 층 빌딩)",
+  "유튜브 영상 설명·자막 https://youtu.be/cTuBaqgfT_g (사무실 출근 자동화)",
+  "유튜브 영상 설명·자막 https://youtu.be/AAmr6EejDm0 (강의실 스튜디오)",
+  "유튜브 영상 설명·자막 https://youtu.be/KN-fQjz9bMk (북카페)",
+  "유튜브 영상 설명 https://youtu.be/u3Gnm0ALWY4 (무인 매장)",
+  "유튜브 영상 설명 https://youtu.be/OpKLfpTOiiI (무인 스크린 골프장)"
+ ],
+ "not_used": [
+  "B2B 금액·공간당 단가",
+  "강의실·북카페 상호(본문에서는 일반 명칭)",
+  "자막 오인식이 의심되는 에어컨 제조사명",
+  "사진"
+ ],
+ "persuasion": "사회적 증거·권위(공개 영상으로 확인되는 구축 사례)",
+ "models": "제1원리(상업 공간 IoT는 운영 도구), 뒤집기(해놔도 안 쓴다는 통념)",
+ "publish_status": "네이버 예약 완료(2026-12-05 09:00, 2026-12-01 기존 예약 글 내용 교체)",
+ "naver_log_no": "224500060023"
+}
