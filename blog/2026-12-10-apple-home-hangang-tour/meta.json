@@ -1,0 +1,36 @@
+{
+ "category": "스마트공간",
+ "tags": [
+  "애플홈킷",
+  "애플홈",
+  "아이폰스마트홈",
+  "매터",
+  "Matter",
+  "구글네스트온도조절기",
+  "스마트조명",
+  "스마트홈"
+ ],
+ "youtube_url": "https://youtu.be/dIQaNDzsGw0",
+ "schedule": "2026-12-10 09:00",
+ "title": "아이폰만 쓰는데 스마트홈 될까요? 애플 홈으로 구성한 서울 한강뷰 집",
+ "images": [],
+ "sources": [
+  "유튜브 자막·설명 https://youtu.be/dIQaNDzsGw0 (기기 구성, 자동화 5가지, 페이드 조명, 설정 난이도, 조회수 12,269 / 2026-12-07)",
+  "유튜브 자막 https://youtu.be/HjFedN8-VHs (도어벨·도어락 활용 장면, 귀가 30분 전 에어컨)",
+  "vault 20_지식/기술/Matter.md (매터로 연결되는 기기 종류)",
+  "vault .claude/skills/natural-korean/references/examples.md (현장 점검 피드백, 눈뽕)",
+  "vault .claude/skills/apartment-layout/references/배치규칙_v1.md 13-1 (홈 허브는 고객 준비)",
+  "vault .claude/skills/consult-reply/references/b2c/03 FAQ.md Q11 (가전 기준 플랫폼 안내)"
+ ],
+ "not_used": [
+  "동 단위 지역명(영상에는 나오지만 본문은 서울로만 표기)",
+  "평형(영상에 없음)",
+  "고객 정보",
+  "가격",
+  "사진"
+ ],
+ "persuasion": "사회적 증거(공개 영상으로 확인되는 구축 사례), 호감(어려운 점을 먼저 말함)",
+ "models": "뒤집기(구글 제품은 애플 홈에 안 된다는 통념), 인센티브(설정이 어려운 플랫폼일수록 전문가 필요)",
+ "publish_status": "원고만 커밋(2026-12-07). Aside 브라우저 네이버 로그인이 풀려 있어 예약 미등록",
+ "review": "natural-korean 절차 + checker 검수 1회 반영(2026-12-07). 대표 확인 권장: 1편 \"삼성 스마트싱스 출신 개발자가 설계\" 3인칭 표현, 3편 \"오래된 에어컨\" 적용 범위"
+}
